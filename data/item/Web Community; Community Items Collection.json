@@ -31,8 +31,8 @@
 		},
 		"edition": "classic",
 		"dateAdded": 1537874753,
-		"dateLastModified": 1786039815,
-		"_dateLastModifiedHash": "5c74ef892a"
+		"dateLastModified": 1798734303,
+		"_dateLastModifiedHash": "f11abb71b0"
 	},
 	"item": [
 		{
@@ -222,11 +222,70 @@
 					"entries": [
 						"The wearer gains the ability to cast the shocking bolt spell as a legendary action once per turn.",
 						{
-							"name": "Shocking bolt",
-							"type": "entries",
-							"entries": [
-								"{@b {@spell Shocking bolt|Darklords&DomainsVol1}:} Ranged Spell Attack: +4 to hit (with advantage on the attack roll if the target is wearing armor made of metal), range 60 ft., one target. Hit: 10 (3d6) lightning damage."
-							]
+							"type": "statblockInline",
+							"statblockType": "spell",
+							"statblockData": {
+								"name": "Shocking bolt",
+								"source": "COMItems",
+								"level": 2,
+								"school": "V",
+								"time": [
+									{
+										"number": 1,
+										"unit": "action"
+									}
+								],
+								"range": {
+									"type": "line",
+									"distance": {
+										"type": "feet",
+										"amount": 60
+									}
+								},
+								"components": {
+									"s": true
+								},
+								"duration": [
+									{
+										"type": "timed",
+										"duration": {
+											"type": "round",
+											"amount": 1,
+											"upTo": true
+										},
+										"concentration": false
+									}
+								],
+								"entries": [
+									"{@atk rs} {@hit 4} to hit (with advantage on the attack roll if the target is wearing armor made of metal), range 60 ft., one target. {@h}10 ({@damage 3d6}) lightning damage."
+								],
+								"classes": {
+									"fromClassList": [
+										{
+											"name": "Druid",
+											"source": "PHB"
+										},
+										{
+											"name": "Sorcerer",
+											"source": "PHB"
+										},
+										{
+											"name": "Wizard",
+											"source": "PHB"
+										},
+										{
+											"name": "Warlock",
+											"source": "PHB"
+										}
+									]
+								},
+								"damageInflict": [
+									"lightning"
+								],
+								"areaTags": [
+									"L"
+								]
+							}
 						}
 					]
 				}
@@ -247,11 +306,70 @@
 						"entries": [
 							"The wearer gains the ability to cast the shocking bolt spell as a legendary action once per turn.",
 							{
-								"name": "Shocking bolt",
-								"type": "entries",
-								"entries": [
-									"{@b {@spell Shocking bolt|Darklords&DomainsVol1}:} Ranged Spell Attack: +4 to hit (with advantage on the attack roll if the target is wearing armor made of metal), range 60 ft., one target. Hit: 10 (3d6) lightning damage."
-								]
+								"type": "statblockInline",
+								"statblockType": "spell",
+								"statblockData": {
+									"name": "Shocking bolt",
+									"source": "COMItems",
+									"level": 2,
+									"school": "V",
+									"time": [
+										{
+											"number": 1,
+											"unit": "action"
+										}
+									],
+									"range": {
+										"type": "line",
+										"distance": {
+											"type": "feet",
+											"amount": 60
+										}
+									},
+									"components": {
+										"s": true
+									},
+									"duration": [
+										{
+											"type": "timed",
+											"duration": {
+												"type": "round",
+												"amount": 1,
+												"upTo": true
+											},
+											"concentration": false
+										}
+									],
+									"entries": [
+										"{@atk rs} {@hit 4} to hit (with advantage on the attack roll if the target is wearing armor made of metal), range 60 ft., one target. {@h}10 ({@damage 3d6}) lightning damage."
+									],
+									"classes": {
+										"fromClassList": [
+											{
+												"name": "Druid",
+												"source": "PHB"
+											},
+											{
+												"name": "Sorcerer",
+												"source": "PHB"
+											},
+											{
+												"name": "Wizard",
+												"source": "PHB"
+											},
+											{
+												"name": "Warlock",
+												"source": "PHB"
+											}
+										]
+									},
+									"damageInflict": [
+										"lightning"
+									],
+									"areaTags": [
+										"L"
+									]
+								}
 							}
 						]
 					},
